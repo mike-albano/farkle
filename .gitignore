@@ -1,7 +1,21 @@
+# Dependencies & build outputs
 node_modules/
 dist/
 .firebase/
 .DS_Store
+
+# Gameshow subfolder artifacts & local runtime state
 gameshow/node_modules/
 gameshow/dist/
 gameshow/data/
+
+# Secrets, environment files & keys (never commit to public repo)
+.env
+.env.*
+!.env.example
+gameshow/.env
+gameshow/.env.*
+*.pem
+*.key
+*service-account*.json
+firebase-debug.log*
