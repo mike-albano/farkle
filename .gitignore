@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.firebase/
+.DS_Store
+gameshow/node_modules/
+gameshow/dist/
+gameshow/data/
